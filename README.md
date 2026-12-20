@@ -4,10 +4,10 @@
 
 **날아오는 공격을 패링으로 되받아치며 친구 김스프를 구하러 가는 1인용 횡스크롤 액션 게임**
 
-[![최신 버전 1.59 다운로드](https://img.shields.io/badge/Windows-1.59%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.59)
+[![최신 버전 1.60 다운로드](https://img.shields.io/badge/Windows-1.60%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.60)
 [![웹에서 플레이](https://img.shields.io/badge/%EC%9B%B9%EC%97%90%EC%84%9C%20%ED%94%8C%EB%A0%88%EC%9D%B4-1.30-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://save-kimsoup-web.groovy-aphid-1596.chatgpt.site/)
 
-**최신 버전: [승쿠런 1.59](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.59)** · [모든 릴리스](https://github.com/jinjin6086/Save-KimSoup/releases)
+**최신 버전: [승쿠런 1.60](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.60)** · [모든 릴리스](https://github.com/jinjin6086/Save-KimSoup/releases)
 
 <img src="docs/images/lobby.jpg" width="820" alt="김스프를 구해라 로비 화면">
 
@@ -24,7 +24,7 @@
 - [종결 보스](#종결-보스)
 - [스킬](#스킬)
 - [연습 모드와 기록](#연습-모드와-기록)
-- [최근 업데이트](#최근-업데이트-144--159)
+- [최근 업데이트](#최근-업데이트-144--160)
 - [어떻게 만들었나요](#어떻게-만들었나요)
 - [만든 사람들](#만든-사람들)
 
@@ -38,7 +38,7 @@
 
 | 플랫폼 | 버전 | 방법 |
 | --- | --- | --- |
-| **Windows x64** | **1.59** | [릴리스 페이지](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.59)에서 `1.59.zip`을 받아 **전체를 압축 해제**한 뒤, 폴더 안의 `승쿠런 1.59 버전.exe`를 실행합니다. .NET을 따로 설치할 필요가 없습니다. |
+| **Windows x64** | **1.60** | [릴리스 페이지](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.60)에서 `1.60.zip`을 받아 **전체를 압축 해제**한 뒤, 폴더 안의 `승쿠런 1.60 버전.exe`를 실행합니다. .NET을 따로 설치할 필요가 없습니다. |
 | 웹 (PC · 모바일 터치) | 1.30 | [웹에서 플레이](https://save-kimsoup-web.groovy-aphid-1596.chatgpt.site/) — 이전 버전 기준입니다. |
 
 > `Assets` 폴더가 실행 파일 옆에 있어야 합니다. ZIP 안의 파일을 따로 꺼내지 말고 폴더째 풀어 주세요.
@@ -120,7 +120,7 @@
 - **랭킹** — 본편에서는 도달 라운드와 클리어 시간을 기록합니다. 김스프를 구출하면 이름을 남길 수 있고, 클리어 기록은 랭킹 맨 위에 노란색 **게임 클리어**로 표시됩니다.
 - 컷신은 건너뛸 수 있습니다.
 
-## 최근 업데이트 (1.44 → 1.59)
+## 최근 업데이트 (1.44 → 1.60)
 
 | 버전 | 내용 |
 | --- | --- |
@@ -132,6 +132,7 @@
 | 1.55 · 1.56 | 영웅현서 아공간 진입 대사 “패링도 잠겼어..”와 봉인 안내 문구 |
 | 1.57 | 스킬 정리: Q 4종 · 패시브 4종. 파괴옥 빨간 구슬 패턴 중 장애물 제거 |
 | 1.58 · 1.59 | 스킬 선택은 방향키 + ENTER로만, 메테오 첫 비와 최후발악에 `SHIFT` + `SPACE` 연타 추천 안내 |
+| 1.60 | 스킬 카드 설명에서 빠진 클론 패시브 관련 문구 정리 |
 
 버전별 자세한 내용은 [릴리스 페이지](https://github.com/jinjin6086/Save-KimSoup/releases)를 확인하세요.
 
@@ -147,11 +148,11 @@
 - **1.16 → 1.22** — 김스프 납치와 마왕성 쪽지 오프닝, 스테이지 이동·보스 연출, 첫 라운드 조작 학습, 금색 패링 범위, 강로디언 레이저.
 - **1.25 → 1.30** — 영웅현서의 경계·아공간과 뼈다구의 망자 악단 추가, 터치가 되는 웹판.
 - **1.31 → 1.43** — 연출 다듬기와 최적화.
-- **1.44 → 1.59** — 위의 [최근 업데이트](#최근-업데이트-144--159) 참고.
+- **1.44 → 1.60** — 위의 [최근 업데이트](#최근-업데이트-144--160) 참고.
 
 </details>
 
-> 저장소의 `src` 폴더는 이전 버전의 소스입니다. 최신 실행 파일은 [릴리스](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.59)에서 받아 주세요.
+> 저장소의 `src` 폴더는 이전 버전의 소스입니다. 최신 실행 파일은 [릴리스](https://github.com/jinjin6086/Save-KimSoup/releases/tag/1.60)에서 받아 주세요.
 
 ## 만든 사람들
 
