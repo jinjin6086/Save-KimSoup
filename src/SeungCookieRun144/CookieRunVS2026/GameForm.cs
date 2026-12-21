@@ -156,6 +156,7 @@ public sealed class GameForm : Form
 		{
 			timer.Interval = 10;
 		}
+		game.AudioHeartbeat();
 		game.AdvanceClearTimerFromHost(num);
 		game.UpdateGame(deltaSeconds);
 		if (WindowState != FormWindowState.Minimized)

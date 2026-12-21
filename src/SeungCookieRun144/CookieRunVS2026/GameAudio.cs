@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace CookieRunVS2026;
 
-internal sealed class GameAudio : IDisposable
+internal sealed partial class GameAudio : IDisposable
 {
 	private sealed class Voice : IDisposable
 	{
@@ -1492,6 +1492,7 @@ internal sealed class GameAudio : IDisposable
 		PrepareDialogueSounds();
 		PrepareSoundResources();
 		audioOutput = new SteadyWaveOutput(softwareMixer);
+		BeginAudioHealth();
 	}
 
 	public void PlayLaserCharge(int frames)
@@ -1885,6 +1886,7 @@ internal sealed class GameAudio : IDisposable
 
 	public void Collect()
 	{
+		CheckAudioHealth();
 		UpdateMusic();
 		for (int num = voices.Count - 1; num >= 0; num--)
 		{
@@ -1916,6 +1918,7 @@ internal sealed class GameAudio : IDisposable
 
 	public void Dispose()
 	{
+		LogAudioState("exit");
 		StopAll();
 		audioOutput?.Dispose();
 		audioOutput = null;
