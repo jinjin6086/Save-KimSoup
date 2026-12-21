@@ -7,7 +7,9 @@
 - 한글 입력 상태에서 키가 씹히던 한/영키 버그 수정
 - PNG 무손실 재압축 (274.6MB → 240.0MB)
 
-**다운로드: [release/1.44](release/1.44/README.md)** (1.43의 Assets 폴더에 exe만 넣으면 됩니다)
+**다운로드: [release/1.61](release/1.61/README.md)** (1.60 기반 소리 수정, 1.60의 Assets 폴더에 exe만 넣으면 됩니다)
+
+이전: [release/1.44](release/1.44/README.md) (1.43 기반)
 
 [1.44 소스와 상세 설명](src/SeungCookieRun144/README.md)
 
